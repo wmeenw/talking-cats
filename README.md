@@ -2,9 +2,9 @@
 
 The cats from [Pink Office](https://github.com/wmeenw/pink-office) get a voice. Pink Office shows Claude Code agents as pixel cats at their desks. This Java program listens to the office and says out loud when a cat starts working, finishes, or needs your answer, so you can look away from the screen.
 
-[![Pixel cats at their desks in Pink Office, one of them asks: Meow? I need your answer.](docs/preview.png)](docs/talking-cats.mp4)
+[![Pixel cats at their desks in Pink Office, one of them asks: Meow? I need your answer.](docs/preview.png)](https://cdn.jsdelivr.net/gh/wmeenw/talking-cats@main/docs/talking-cats.mp4)
 
-[▶ Watch with sound](docs/talking-cats.mp4) (27 seconds, a scripted demo scene)
+[▶ Watch with sound](https://cdn.jsdelivr.net/gh/wmeenw/talking-cats@main/docs/talking-cats.mp4) (27 seconds, a scripted demo scene)
 
 ```
 🐱 debugger: I smell a bug.
